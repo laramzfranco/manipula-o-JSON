@@ -1,0 +1,20 @@
+[
+  {
+    "nome": "Taylor Swift",
+    "Nacionalidade": "Americana",
+    "Idade": 36,
+    "vivo": true
+  },
+  {
+    "nome": "Michael Jackson",
+    "Nacionalidade": "Americano",
+    "Idade": 50,
+    "vivo": false
+  },
+  {
+    "nome": "Fernanda Montenegro",
+    "Nacionalidade": "Brasileira",
+    "Idade": 96,
+    "vivo": true
+  }
+]
